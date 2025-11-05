@@ -1,0 +1,351 @@
+import 'dart:convert';
+import 'dart:async';
+import 'dart:math';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:rive/rive.dart';
+import 'package:just_audio/just_audio.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await RiveFile.initialize();
+  runApp(const LipSyncApp());
+}
+
+class LipSyncApp extends StatelessWidget {
+  const LipSyncApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Lip Sync Animation',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(primarySwatch: Colors.blue),
+      home: const LipSyncPage(),
+    );
+  }
+}
+
+class LipSyncPage extends StatefulWidget {
+  const LipSyncPage({super.key});
+
+  @override
+  State<LipSyncPage> createState() => _LipSyncPageState();
+}
+
+class _LipSyncPageState extends State<LipSyncPage> {
+  Artboard? _artboard;
+  final _audioPlayer = AudioPlayer();
+  bool _isLoading = true;
+  List<dynamic> _visemes = [];
+
+  SimpleAnimation? _idleController;
+  Timer? _idleCycleTimer;
+  final List<RiveAnimationController> _activeControllers = [];
+  final Random _random = Random();
+
+  static const String _riveAssetPath = 'assets/animation.riv';
+  static const String _visemeJsonPath = 'assets/visemes.json';
+  static const String _audioAssetPath = 'assets/speech.mp3';
+
+  @override
+  void initState() {
+    super.initState();
+    _loadAssets();
+  }
+
+  Future<void> _loadAssets() async {
+    try {
+      final data = await rootBundle.load(_riveAssetPath);
+      final file = RiveFile.import(data);
+      final artboard = file.artboardByName('riveflutter') ?? file.mainArtboard;
+
+      _startIdleCycle(artboard);
+
+      final jsonString = await rootBundle.loadString(_visemeJsonPath);
+      _visemes = jsonDecode(jsonString);
+
+      setState(() {
+        _artboard = artboard;
+        _isLoading = false;
+      });
+
+      print('✅ Assets loaded (visemes: ${_visemes.length})');
+    } catch (e) {
+      print('❌ Error loading assets: $e');
+      setState(() {
+        _isLoading = false;
+      });
+    }
+  }
+
+  void _startIdleCycle(Artboard artboard) {
+    _idleCycleTimer?.cancel();
+
+    void playIdleOnce() {
+      if (_idleController != null) {
+        try {
+          artboard.removeController(_idleController!);
+        } catch (_) {}
+      }
+
+      final controller = SimpleAnimation('idle');
+      controller.instance?.animation?.loop = Loop.oneShot;
+      artboard.addController(controller);
+      _idleController = controller;
+
+      final duration = controller.instance?.animation?.durationSeconds ?? 2.0;
+      Future.delayed(Duration(milliseconds: (duration * 1000).toInt() + 100), () {
+        try {
+          artboard.removeController(controller);
+        } catch (_) {}
+        _idleController = null;
+      });
+    }
+
+    playIdleOnce();
+    _idleCycleTimer = Timer.periodic(const Duration(seconds: 5), (_) {
+      playIdleOnce();
+    });
+  }
+
+  Future<void> _reloadArtboardAndRestartIdle() async {
+    try {
+      final data = await rootBundle.load(_riveAssetPath);
+      final file = RiveFile.import(data);
+      final newArtboard = file.artboardByName('riveflutter') ?? file.mainArtboard;
+
+      _startIdleCycle(newArtboard);
+
+      setState(() {
+        _artboard = newArtboard;
+        _activeControllers.clear();
+      });
+    } catch (e) {
+      print('❌ Error reloading artboard: $e');
+    }
+  }
+
+  Future<void> _playAudioAndVisemes() async {
+    if (_artboard == null || _visemes.isEmpty) return;
+
+    try {
+      await _audioPlayer.setAsset(_audioAssetPath);
+    } catch (e) {
+      print('❌ Error loading audio: $e');
+      return;
+    }
+
+    await _audioPlayer.play();
+
+    int visemeIndex = 0;
+    bool done = false;
+    SimpleAnimation? lastVisemeController;
+    const overlapDuration = Duration(milliseconds: 200);
+
+    // Head tilt interval
+    const headBobbingInterval = Duration(seconds: 5);
+    DateTime lastHeadTime = DateTime.now().subtract(headBobbingInterval);
+
+    // Blink interval (random between 3–6 seconds)
+    DateTime lastBlinkTime = DateTime.now().subtract(const Duration(seconds: 4));
+    const blinkMin = 3;
+    const blinkMax = 6;
+
+    final ticker = Stream.periodic(const Duration(milliseconds: 30))
+        .asyncMap((_) => _audioPlayer.position)
+        .listen((pos) {
+      if (done) return;
+
+      final currentTime = pos.inMilliseconds / 1000.0;
+
+      // --- Handle visemes ---
+      if (visemeIndex < _visemes.length) {
+        final viseme = _visemes[visemeIndex];
+        final visemeTime = (viseme['time'] as num).toDouble();
+
+        if (currentTime >= visemeTime) {
+          final name = viseme['viseme'] as String;
+          final anim = _artboard!.animations.firstWhere(
+            (a) => a.name == name,
+            orElse: () => _artboard!.animations.first,
+          );
+
+          final controller = SimpleAnimation(anim.name);
+          controller.instance?.animation?.loop = Loop.oneShot;
+
+          _artboard!.addController(controller);
+          _activeControllers.add(controller);
+
+          if (lastVisemeController != null) {
+            Future.delayed(overlapDuration, () {
+              try {
+                _artboard!.removeController(lastVisemeController!);
+              } catch (_) {}
+              _activeControllers.remove(lastVisemeController);
+            });
+          }
+
+          lastVisemeController = controller;
+          visemeIndex++;
+        }
+      }
+
+      // --- Handle head tilt (every 5 seconds, subtle random rotation) ---
+      if (DateTime.now().difference(lastHeadTime) >= headBobbingInterval) {
+        lastHeadTime = DateTime.now();
+
+        final headAnims = _artboard!.animations.where((a) => a.name == 'headtilt');
+        if (headAnims.isNotEmpty) {
+          final headAnim = headAnims.first;
+          final headController = SimpleAnimation(headAnim.name);
+
+          // Random subtle variation
+          double variation = 0.7 + _random.nextDouble() * 0.6; // 0.7–1.3 speed
+          headController.instance?.animation?.speed = variation;
+          headController.instance?.animation?.loop = Loop.oneShot;
+
+          _artboard!.addController(headController);
+          _activeControllers.add(headController);
+
+          final headDuration = headController.instance?.animation?.durationSeconds ?? 0.3;
+          Future.delayed(Duration(milliseconds: (headDuration * 1000).toInt()), () {
+            try {
+              _artboard!.removeController(headController);
+            } catch (_) {}
+            _activeControllers.remove(headController);
+          });
+        }
+      }
+
+      // --- Handle random blink (3–6 seconds) ---
+      if (DateTime.now().difference(lastBlinkTime).inSeconds >=
+          blinkMin + _random.nextInt(blinkMax - blinkMin)) {
+        lastBlinkTime = DateTime.now();
+
+        final blinkAnims = _artboard!.animations.where((a) => a.name == 'blink');
+        if (blinkAnims.isNotEmpty) {
+          final blinkAnim = blinkAnims.first;
+          final blinkController = SimpleAnimation(blinkAnim.name);
+          blinkController.instance?.animation?.loop = Loop.oneShot;
+
+          _artboard!.addController(blinkController);
+          _activeControllers.add(blinkController);
+
+          final blinkDuration = blinkController.instance?.animation?.durationSeconds ?? 0.2;
+          Future.delayed(Duration(milliseconds: (blinkDuration * 1000).toInt()), () {
+            try {
+              _artboard!.removeController(blinkController);
+            } catch (_) {}
+            _activeControllers.remove(blinkController);
+          });
+        }
+      }
+    });
+
+    _audioPlayer.playerStateStream.listen((state) {
+      if (state.processingState == ProcessingState.completed) {
+        done = true;
+        ticker.cancel();
+        for (final c in List<RiveAnimationController>.from(_activeControllers)) {
+          try {
+            _artboard!.removeController(c);
+          } catch (_) {}
+        }
+        _activeControllers.clear();
+        _reloadArtboardAndRestartIdle();
+      }
+    });
+  }
+
+  Future<void> _playWave() async {
+    if (_artboard == null) return;
+
+    final waveAnim = _artboard!.animations.firstWhere(
+      (a) => a.name == 'Wave',
+      orElse: () => throw Exception('Wave animation not found'),
+    );
+
+    if (_idleController != null) {
+      final tempIdle = _idleController;
+      _idleController = null;
+      Future.delayed(const Duration(milliseconds: 200), () {
+        try {
+          _artboard!.removeController(tempIdle!);
+        } catch (_) {}
+      });
+    }
+
+    final waveController = SimpleAnimation(waveAnim.name);
+    waveController.instance?.animation?.loop = Loop.oneShot;
+    _artboard!.addController(waveController);
+    _activeControllers.add(waveController);
+
+    final waveDuration = waveController.instance?.animation?.durationSeconds ?? 1.0;
+    await Future.delayed(Duration(milliseconds: (waveDuration * 1000).toInt() + 100));
+
+    try {
+      _artboard!.removeController(waveController);
+    } catch (_) {}
+    _activeControllers.remove(waveController);
+
+    _reloadArtboardAndRestartIdle();
+  }
+
+  Future<void> _playFullSequence() async {
+    if (_artboard == null) return;
+    final waveFuture = _playWave();
+    await Future.delayed(const Duration(milliseconds: 100));
+    _playAudioAndVisemes();
+    await waveFuture;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Lip Sync Animation')),
+      body: SafeArea(
+        child: Center(
+          child: _isLoading
+              ? const CircularProgressIndicator()
+              : LayoutBuilder(
+                  builder: (context, constraints) {
+                    final double size = constraints.maxHeight * 0.9;
+
+                    return SingleChildScrollView(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          SizedBox(
+                            height: size,
+                            width: size,
+                            child: _artboard == null
+                                ? const SizedBox()
+                                : Rive(
+                                    artboard: _artboard!,
+                                    fit: BoxFit.contain,
+                                    alignment: Alignment.center,
+                                  ),
+                          ),
+                          const SizedBox(height: 24),
+                          ElevatedButton(
+                            onPressed: _playFullSequence,
+                            child: const Text('Play Full Animation'),
+                          ),
+                        ],
+                      ),
+                    );
+                  },
+                ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    _idleCycleTimer?.cancel();
+    _audioPlayer.dispose();
+    super.dispose();
+  }
+}

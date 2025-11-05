@@ -1,0 +1,1878 @@
+[
+  {
+    "time": 0.0,
+    "viseme": "mouth_rest"
+  },
+  {
+    "time": 0.06,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 0.126,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 0.192,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 0.258,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 0.324,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 0.39,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 0.55,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 0.71,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 1.02,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 1.11,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 1.2,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 1.27,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 1.34,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 1.41,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 1.485,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 1.56,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 1.632,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 1.704,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 1.776,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 1.848,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 1.92,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 1.992,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 2.064,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 2.136,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 2.208,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 2.28,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 2.38,
+    "viseme": "mouth_rest"
+  },
+  {
+    "time": 2.88,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 3.18,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 3.255,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 3.33,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 3.48,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 3.606,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 3.706,
+    "viseme": "mouth_rest"
+  },
+  {
+    "time": 4.38,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 4.47,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 4.56,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 4.623,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 4.685,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 4.748,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 4.811,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 4.874,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 4.936,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 4.999,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 5.062,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 5.125,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 5.187,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 5.25,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 5.325,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 5.4,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 5.543,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 5.685,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 5.827,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 6.12,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 6.195,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 6.27,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 6.35,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 6.43,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 6.51,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 6.59,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 6.67,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 6.75,
+    "viseme": "mouth_TS"
+  },
+  {
+    "time": 6.825,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 6.9,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 6.982,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 7.064,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 7.145,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 7.227,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 7.309,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 7.391,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 7.473,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 7.555,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 7.636,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 7.718,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 7.98,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 8.07,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 8.16,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 8.265,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 8.37,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 8.457,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 8.544,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 8.631,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 8.718,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 8.805,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 8.892,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 8.979,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 9.066,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 9.153,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 9.24,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 9.29,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 9.34,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 9.39,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 9.45,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 9.51,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 9.57,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 9.66,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 9.75,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 9.84,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 9.93,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 10.02,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 10.11,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 10.2,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 10.29,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 10.38,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 10.47,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 10.56,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 10.65,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 10.74,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 11.19,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 11.29,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 11.39,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 11.49,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 11.58,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 11.67,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 11.76,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 11.85,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 11.92,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 11.99,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 12.06,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 12.255,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 12.6,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 12.682,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 12.765,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 12.848,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 12.93,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 13.14,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 13.236,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 13.332,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 13.428,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 13.524,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 13.62,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 13.71,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 13.8,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 13.877,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 13.954,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 14.031,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 14.109,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 14.186,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 14.263,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 14.34,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 14.4,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 14.46,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 14.52,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 14.598,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 14.676,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 14.754,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 14.832,
+    "viseme": "mouth_X"
+  },
+  {
+    "time": 14.91,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 14.985,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 15.06,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 15.14,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 15.22,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 15.3,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 15.38,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 15.46,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 15.54,
+    "viseme": "mouth_TS"
+  },
+  {
+    "time": 15.615,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 15.69,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 15.78,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 15.87,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 15.96,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 16.05,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 16.14,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 16.23,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 16.32,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 16.41,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 16.86,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 16.946,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 17.032,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 17.119,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 17.205,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 17.291,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 17.378,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 17.464,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 17.55,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 17.625,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 17.7,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 17.775,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 17.85,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 17.91,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 17.97,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 18.03,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 18.105,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 18.18,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 18.255,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 18.33,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 18.54,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 18.615,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 18.69,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 18.765,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 18.84,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 18.885,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 18.93,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 18.975,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 19.02,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 19.098,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 19.176,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 19.254,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 19.332,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 19.41,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 19.488,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 19.566,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 19.644,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 19.722,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 19.8,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 19.875,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 19.98,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 20.04,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 20.1,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 20.22,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 20.313,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 20.407,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 20.5,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 20.593,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 20.687,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 20.78,
+    "viseme": "mouth_H"
+  },
+  {
+    "time": 20.873,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 20.967,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 21.18,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 21.263,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 21.346,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 21.429,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 21.512,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 21.595,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 21.678,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 21.762,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 21.845,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 21.928,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 22.011,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 22.094,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 22.177,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 22.26,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 22.33,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 22.4,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 22.47,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 22.56,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 22.65,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 22.74,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 22.83,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 22.92,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 23.01,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 23.1,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 23.58,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 23.685,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 23.79,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 23.88,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 23.97,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 24.06,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 24.135,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 24.21,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 24.3,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 24.39,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 24.48,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 24.57,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 24.66,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 24.75,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 24.84,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 24.93,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 25.02,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 25.11,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 25.196,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 25.281,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 25.367,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 25.453,
+    "viseme": "mouth_M"
+  },
+  {
+    "time": 25.539,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 25.624,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 25.71,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 25.785,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 25.86,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 25.935,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 26.01,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 26.085,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 26.16,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 26.235,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 26.31,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 26.385,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 26.46,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 26.58,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 26.7,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 26.82,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 26.87,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 26.92,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 26.97,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 27.03,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 27.09,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 27.27,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 27.345,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 27.42,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 27.501,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 27.583,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 27.664,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 27.746,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 27.827,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 27.909,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 28.02,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 28.097,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 28.175,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 28.252,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 28.329,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 28.406,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 28.483,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 28.56,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 28.67,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 28.78,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 28.89,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 29.0,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 29.11,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 29.21,
+    "viseme": "mouth_rest"
+  },
+  {
+    "time": 29.82,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 29.92,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 30.02,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.12,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.205,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 30.29,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.375,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 30.46,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.545,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 30.63,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 30.68,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.73,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 30.78,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 30.83,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 30.88,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 30.93,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 30.99,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 31.05,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 31.11,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 31.17,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 31.23,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 31.29,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 31.35,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 31.41,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 31.47,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 31.53,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 31.59,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 31.65,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 31.71,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 31.77,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 31.83,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 31.89,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 31.95,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 32.01,
+    "viseme": "mouth_F"
+  },
+  {
+    "time": 32.08,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 32.15,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 32.22,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 32.29,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 32.36,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 32.43,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 32.5,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 32.57,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 32.64,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 32.711,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 32.782,
+    "viseme": "mouth_H"
+  },
+  {
+    "time": 32.854,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 32.925,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 32.996,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 33.068,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 33.139,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 33.21,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 33.28,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 33.35,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 33.42,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 33.72,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 33.82,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 33.92,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 34.02,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 34.12,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 34.22,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 34.32,
+    "viseme": "mouth_H"
+  },
+  {
+    "time": 34.42,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 34.52,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 35.01,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 35.09,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 35.17,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 35.25,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 35.325,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 35.4,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 35.478,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 35.556,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 35.634,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 35.712,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 35.79,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 35.858,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 35.925,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 35.992,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 36.06,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 36.138,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 36.216,
+    "viseme": "mouth_S"
+  },
+  {
+    "time": 36.294,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 36.372,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 36.45,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 36.54,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 36.63,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 36.72,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 36.8,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 36.88,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 36.96,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 37.04,
+    "viseme": "mouth_CH"
+  },
+  {
+    "time": 37.12,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 37.2,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 37.305,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 37.41,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 37.515,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 37.77,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 37.848,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 37.926,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 38.004,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 38.082,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 38.16,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 38.235,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 38.31,
+    "viseme": "mouth_J"
+  },
+  {
+    "time": 38.4,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 38.49,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 38.58,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 38.67,
+    "viseme": "mouth_TS"
+  },
+  {
+    "time": 38.76,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 38.85,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 38.94,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 39.008,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 39.076,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 39.145,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 39.213,
+    "viseme": "mouth_SH"
+  },
+  {
+    "time": 39.281,
+    "viseme": "mouth_P"
+  },
+  {
+    "time": 39.349,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 39.417,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 39.485,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 39.554,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 39.622,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 39.69,
+    "viseme": "mouth_V"
+  },
+  {
+    "time": 39.774,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 39.858,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 39.942,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 40.026,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 40.11,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 40.18,
+    "viseme": "mouth_D"
+  },
+  {
+    "time": 40.25,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 40.38,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 40.53,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 40.609,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 40.688,
+    "viseme": "mouth_K"
+  },
+  {
+    "time": 40.766,
+    "viseme": "mouth_L"
+  },
+  {
+    "time": 40.845,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 40.924,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 41.002,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 41.081,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 41.16,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 41.26,
+    "viseme": "mouth_rest"
+  },
+  {
+    "time": 42.3,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 42.367,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 42.435,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 42.502,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 42.57,
+    "viseme": "mouth_Z"
+  },
+  {
+    "time": 42.645,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 42.72,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 42.84,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 42.96,
+    "viseme": "mouth_R"
+  },
+  {
+    "time": 43.08,
+    "viseme": "mouth_other"
+  },
+  {
+    "time": 43.2,
+    "viseme": "mouth_T"
+  },
+  {
+    "time": 43.5,
+    "viseme": "mouth_TS"
+  },
+  {
+    "time": 43.605,
+    "viseme": "mouth_OU"
+  },
+  {
+    "time": 43.71,
+    "viseme": "mouth_B"
+  },
+  {
+    "time": 43.791,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 43.873,
+    "viseme": "mouth_G"
+  },
+  {
+    "time": 43.954,
+    "viseme": "mouth_E"
+  },
+  {
+    "time": 44.036,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 44.117,
+    "viseme": "mouth_AEI"
+  },
+  {
+    "time": 44.199,
+    "viseme": "mouth_N"
+  },
+  {
+    "time": 44.52,
+    "viseme": "mouth_rest"
+  }
+]
